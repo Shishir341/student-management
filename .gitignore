@@ -1,0 +1,12 @@
+# Ignore Visual Studio temporary files
+.vs/
+*.vsidx
+*.user
+*.suo
+*.db
+*.opendb
+*.log
+
+# Ignore build outputs
+bin/
+obj/
